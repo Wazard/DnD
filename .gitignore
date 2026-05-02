@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build folders
+build/
+dist/
+
+# Nuitka
+*.build/
+*.dist/
+*.onefile-build/
+*.egg-info/
+.eggs/
+*.egg
+
+# VS Code
+.vscode/
+
+# Outlook templates
+*.oft
+
+# Project folders
+backgrounds/

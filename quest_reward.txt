@@ -1,0 +1,6 @@
+low: 10d3 silver coins
+medium: 30d2 silver coins
+high: 60d2 silver coins
+exceptional: 8d3 gold coins
+
+if full day: 1.5x normal reward

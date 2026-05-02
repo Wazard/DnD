@@ -1,0 +1,44 @@
+Giorni 1-2:
+Varro punta all'instabilita` iniziale economica. Essendo un nobile ha gia` gente ai suoi piedi, tra queti ci sono:
+ - Bodyguard 1: nome sconosciuto, grossa statura, presenza possente, Mezzorco (il fatto che sia mezz'orco non è noto) (Tiro di conoscenze medio-alto per identificare la razza)
+ - Bodyguard 2: Nome sconosciuto, bassa statura, molto impettito, si occupa sopratutto di controllare cargo e oro, Nano (Anche se nascoso, si puo notare sia un nano) (tiro conoscenze basso per identificarne la razza)
+ - Cassian Rulfo: Funzionario governativo, nessuno lo associa a Varro, ma lavora palesemente per lui. Mezz'elfo sempre sotto l'effetto di trasmutazione (Tiro molto alto per riconoscere che non è umano. Impossibile identificarne la razza)
+ - Aulus Seneca: Mercenario dei bassifondi, Mezz'orco, nasconde la sua razza con un cappuccio e lavora nell'ombra. Piuttosto noto nei bassifondi, ma non il piu` importate.
+ - Lucius Livius: Secondo in carico della gilda dei mercanti. Umano. Geloso dei mercanti nani e gnomi e del loro fiuto per gli affari, vuole il potere tutto nelle sue mani.
+ - Marcus Livius: Fratello di Lucius. Mercante comune. Anche lui umano e con profondo risentimento verso gnomi e nani, come il fratello.
+
+Nei primi due giorni, Varro si occupa di intimidire i mercanti riducendo le consegne e cominciando a creare scarsita` organizzata. Tramite Aulus organizza dei furti mirati ai mercanti non fedeli a Varro.
+Tramite Cassian, le denunce al governo degli attacchi da parte di Aulus vengono cestinati. Varro, da nobile mercante, ingaggia piu` guardie per le sue carovane cosi` da non far insospettire gli alti mercanti,
+e comincia ad offrire protezione in cambio di controllo sul cargo e su una percentuale nelle vendite.
+
+Giorni 3-5:
+Varro riesce a portare dalla sua parte piu` mercanti. L'instabilita` economica comincia a farsi sentire, visto che i prezzi cominciano ad aumentare (+10% su ogni bene, +20% sui beni metallici)
+Tra le righe di Varro si aggiungono:
+ - Publius Nerva: Mercante umano di pozioni e beni magici, gestisce un piccolo giro a sua volta, ma niente di troppo grande.
+ - Quintus Salvius: Marinaio umano specializzato in vendita di pesce. Molto importante, gestisce il 60% del traffico marittimo di Roma
+ - Banda di briganti: Grazie ad Aulus, due bande di poco conto si sono unite con la promessa di potere e hanno preso influenza nei bassifondi, riuscendo ad infiltrarsi anche se di poco nel mercato nero. Senza risultati
+
+A cominciare dal terzo giorno, Varro ha cominciato a far girare monete false tramite Lucius, sfruttando il collegamento con la gilda di mercanti. 
+Comincia a sfruttare i banditi a bloccare selettivamente i carichi, ma non tutti. Questo fa aumentare i prezzi ancora di piu`. 
+Con l'appoggio di Cassian, introduce un pizzo per i mercanti che si rifiutano di sottostare alle sue condizioni. Quelli piu` piccoli, non utili come pedine.
+
+
+Giorni 6-7:
+L'influenza di Varro si estende oltre le mura della citta`, tanto da ridurre i rifornimenti dagli insediamenti limitrofi, tagliando importazioni di grano e selvaggina.
+I mercanti fedeli a Varro non sono immuni alle rivolte, i cittadini cominciano a puntare il dito contro chi credono sia la causa dei prezzi: i mercanti. La protezione offerta da Varro comincia a vacillare, 
+i suoi scagnozzi dicono:
+-mercante: "gli accordi non erano questi! Io avrei dimezzato il carico e voi mi avreste scortato!"
+-scagnozzi: "non è importante ora, cio` che conta è che non hai potere contro di noi"
+I mercanti colpiti indirettamente cominciano a covare risentimento presso il capo della gilda dei mercanti, in quanto la colpa viene data alla sua cattiva gestione
+
+Giorni 8-9:
+Tra gli uomini di varro si aggiungono dei pirati, il cui unico scopo è ridurre anche l'afflusso di pesce e materiali edilizi dal mare. Non affondano le navi, rubano solo parte del carico.
+In citta` si cominciano a vedere sempre piu` guardie. Un po' per via della tensione popolare (scarsita` di cibo) un po' per controllare che nessuno parli.
+Varro comincia ad apparire in pubblico nei panni di un nobile mercante. Con Cassian al suo fianco nei veci di funzionale, offre protezione e stabilita` sotto di lui.
+
+
+Giorno 10:
+I mercanti cedono, molti sono sotto il controllo di Varro, alcuni volontariamente, altri indirettamente. Solo il mercato nero regge, in cui Varro non ha potere.
+Le strade esterne diventano pericolose senza la protezione da parte del nobile. Il mercato collassa, i prezzi sono fuori controllo (1.75x). 
+Lucius prende il controllo della Gilda dei mercanti, Quintus diventa l'unico marinaio a cui affidare carichi di valore. Gli unici a pagare sono i deboli. Quelli senza voce.
+I cittadini sono convinti che solo Varro potra` salvarli. Varro diventa quindi il favorito nelle prossime elezioni.

@@ -1,0 +1,94 @@
+item,seller,stock,price,piece_type,short_description
+Pane,Mercato alimentare,G1:120; G2:110; G3:85; G4:70; G5:55; G6:42; G7:30,2,copper,"Pane comune da mercato, primo bene a ridursi."
+Pasto scadente giornaliero,Taverne minori / venditori di strada,G1:80; G2:80; G3:65; G4:55; G5:45; G6:34; G7:25,1,silver,Cibo povero ma sufficiente per una giornata.
+Pasto normale giornaliero,Taverne / mercato,G1:60; G2:55; G3:42; G4:35; G5:28; G6:20; G7:14,3,silver,Pasto comune per cittadini e lavoratori.
+Pasto buono giornaliero,Locande migliori / quartiere mercantile,G1:25; G2:25; G3:20; G4:18; G5:15; G6:12; G7:10,5,silver,"Pasto migliore, ancora disponibile per chi può pagare."
+Carne,Macellai / mercato alimentare,G1:40; G2:35; G3:25; G4:20; G5:15; G6:10; G7:6,3,silver,"Carne comune, stock in forte calo."
+Carne di strada,Venditori ambulanti,G1:70; G2:70; G3:60; G4:48; G5:35; G6:24; G7:15,1,copper,Spiedini o piccoli tagli poveri.
+Formaggio,Mercato alimentare,G1:45; G2:42; G3:32; G4:25; G5:18; G6:12; G7:8,1,silver,"Formaggio comune, conservabile e quindi richiesto."
+Razioni da viaggio,Mercato / carovanieri,G1:35; G2:32; G3:25; G4:18; G5:12; G6:8; G7:5,5,silver,"Razioni standard da viaggio, sempre più contese."
+Razioni naniche,Borin Martelferro / botteghe specializzate,G1:10; G2:10; G3:8; G4:7; G5:6; G6:4; G7:3,2,gold,"Razioni dense e durevoli, apprezzate da nani e viaggiatori."
+Razioni halfling,Mercato alimentare / venditori halfling,G1:12; G2:12; G3:9; G4:8; G5:6; G6:4; G7:3,2,gold,Razioni compatte ma più curate.
+"Vino comune, caraffa",Taverne / mercato,G1:30; G2:30; G3:28; G4:25; G5:22; G6:18; G7:15,2,silver,"Vino comune, meno colpito del cibo."
+"Grog, caraffa",Taverne portuali,G1:25; G2:25; G3:25; G4:24; G5:22; G6:20; G7:18,2,copper,Bevanda economica da porto.
+"Tè, tazza",Mercato / speziali,G1:40; G2:40; G3:35; G4:30; G5:25; G6:20; G7:16,2,copper,"Tè semplice, consumato da mercanti e artigiani."
+Torcia,Mercato / emporio,G1:80; G2:75; G3:70; G4:65; G5:58; G6:50; G7:42,1,copper,"Torcia comune per viaggi, magazzini e ronde."
+Corda di canapa 15 m,Emporio / carovanieri,G1:25; G2:25; G3:22; G4:20; G5:17; G6:14; G7:11,1,gold,"Corda comune da 50 piedi, molto usata al porto."
+Corda di seta 15 m,Emporio specializzato,G1:5; G2:5; G3:4; G4:4; G5:3; G6:3; G7:2,10,gold,Corda leggera e pregiata.
+Acciarino,Emporio / mercato,G1:20; G2:20; G3:18; G4:17; G5:15; G6:13; G7:11,1,gold,Strumento base per accendere fuochi.
+Zaino,Emporio / pellettieri,G1:15; G2:15; G3:12; G4:11; G5:9; G6:7; G7:6,2,gold,Zaino comune da viaggio.
+Otre,Mercato / pellettieri,G1:30; G2:30; G3:26; G4:23; G5:19; G6:15; G7:12,1,gold,Contenitore d’acqua standard.
+Sacco,Mercato / magazzini,G1:60; G2:55; G3:45; G4:38; G5:30; G6:22; G7:16,1,silver,"Sacco semplice, usato da mercanti e facchini."
+Rampino,Emporio / fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,1,gold,Rampino da corda.
+Lanterna schermabile,Emporio / fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,7,gold,Lanterna con sportello.
+"Olio, ampolla",Emporio / speziali,G1:40; G2:38; G3:32; G4:28; G5:23; G6:18; G7:14,1,silver,Ampolla d’olio per lanterne o usi pratici.
+Gesso,Emporio / scribi,G1:50; G2:50; G3:45; G4:42; G5:38; G6:34; G7:30,1,copper,"Gesso per segnare muri, casse o percorsi."
+Inchiostro,Scribi / emporio,G1:10; G2:10; G3:8; G4:7; G5:6; G6:5; G7:4,8,gold,"Inchiostro da scrittura, costoso e controllato."
+Carta/pergamena,Scribi / emporio,G1:30; G2:30; G3:25; G4:22; G5:18; G6:14; G7:10,2,silver,"Fogli per note, registri o copie."
+Kit da guaritore,Speziali / tempio,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,50,gold,Kit medico con 10 usi.
+Antitossina,Speziali / alchimisti,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,50,gold,Aiuta contro veleni.
+Borsa da cintura,Mercato / pellettieri,G1:20; G2:20; G3:18; G4:16; G5:14; G6:12; G7:10,1,gold,Piccola borsa da cintura.
+Attrezzi da scasso semplici,Emporio discreto / artigiani,G1:3; G2:3; G3:2; G4:2; G5:2; G6:1; G7:1,30,gold,"Attrezzi da scasso base, vendita non troppo pubblica."
+Attrezzi artigiano base,Mercato / artigiani,G1:8; G2:8; G3:6; G4:5; G5:4; G6:3; G7:2,5,gold,Set di strumenti base per un mestiere.
+Pozione Cura Ferite Leggere,Speziali / tempio,G1:8; G2:8; G3:6; G4:5; G5:4; G6:3; G7:2,50,gold,"Pozione curativa semplice, richiesta alta."
+Pozione Cura Ferite Moderate,Speziali / tempio,G1:2; G2:2; G3:1; G4:1; G5:1; G6:0; G7:0,300,gold,"Pozione curativa più potente, stock molto limitato."
+Pozione Rimuovi Paura,Tempio / speziali autorizzati,G1:3; G2:3; G3:2; G4:2; G5:1; G6:1; G7:1,50,gold,Pozione utile contro paura e panico.
+Pozione Benedire Arma,Tempio / bottega sacra,G1:2; G2:2; G3:2; G4:1; G5:1; G6:1; G7:1,50,gold,Pozione sacra per potenziare temporaneamente un’arma.
+Pozione Resistere Energia,Tempio / alchimisti,G1:1; G2:1; G3:1; G4:1; G5:0; G6:0; G7:0,300,gold,Pozione difensiva rara.
+Pergamena Cura Ferite Leggere,Tempio / scribi sacri,G1:5; G2:5; G3:4; G4:3; G5:2; G6:2; G7:1,25,gold,Pergamena curativa base.
+Pergamena Benedizione,Tempio / scribi sacri,G1:3; G2:3; G3:2; G4:2; G5:1; G6:1; G7:1,25,gold,Pergamena di benedizione.
+Acqua santa,Tempio,G1:6; G2:6; G3:5; G4:4; G5:3; G6:2; G7:2,25,gold,Acqua consacrata.
+Rimedi alchemici semplici,Speziali / alchimisti,G1:6; G2:6; G3:5; G4:4; G5:3; G6:2; G7:2,10,gold,Rimedi minori non magici.
+Pugnale,Mercato / fabbri,G1:20; G2:20; G3:18; G4:17; G5:15; G6:13; G7:11,2,gold,Arma leggera comune.
+Randello,Mercato,G1:30; G2:30; G3:30; G4:30; G5:28; G6:26; G7:24,0,copper,Arma improvvisata o bastone robusto.
+Lancia corta,Mercato / fabbri,G1:12; G2:12; G3:10; G4:10; G5:9; G6:8; G7:7,1,gold,Arma semplice usata da guardie e cacciatori.
+Lancia,Mercato / fabbri,G1:10; G2:10; G3:9; G4:9; G5:8; G6:7; G7:6,2,gold,Lancia comune.
+Mazza leggera,Fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,5,gold,Arma contundente semplice.
+Mazza pesante,Fabbri,G1:6; G2:6; G3:5; G4:5; G5:4; G6:4; G7:3,12,gold,Arma pesante da combattimento ravvicinato.
+Ascia,Fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,6,gold,"Ascia comune, usata anche come strumento."
+Spada corta,Fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,10,gold,Arma comune tra guardie e mercenari.
+Spada lunga,Fabbri,G1:6; G2:6; G3:6; G4:5; G5:5; G6:4; G7:4,15,gold,Arma marziale standard.
+Scimitarra,Fabbri,G1:4; G2:4; G3:4; G4:4; G5:3; G6:3; G7:3,15,gold,Arma curva meno comune.
+Arco corto,Mercato / armaiolo,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,30,gold,Arco semplice da caccia o guardia.
+Arco lungo,Armaiolo,G1:5; G2:5; G3:5; G4:5; G5:4; G6:4; G7:3,75,gold,"Arco più potente, costoso."
+Balestra leggera,Armaiolo,G1:6; G2:6; G3:5; G4:5; G5:4; G6:4; G7:3,35,gold,Balestra comune.
+Balestra pesante,Armaiolo,G1:3; G2:3; G3:3; G4:3; G5:2; G6:2; G7:2,50,gold,Balestra più pesante e lenta.
+"Frecce, 20",Mercato / armaiolo,G1:25 fasci; G2:24 fasci; G3:20 fasci; G4:18 fasci; G5:15 fasci; G6:12 fasci; G7:10 fasci,1,gold,Fascio standard da 20 frecce.
+"Quadrelli, 10",Mercato / armaiolo,G1:20 fasci; G2:20 fasci; G3:17 fasci; G4:15 fasci; G5:12 fasci; G6:10 fasci; G7:8 fasci,1,gold,Fascio standard da 10 quadrelli.
+"Proiettili fionda, 10",Mercato,G1:30 sacchetti; G2:30 sacchetti; G3:28 sacchetti; G4:26 sacchetti; G5:24 sacchetti; G6:22 sacchetti; G7:20 sacchetti,1,copper,Munizioni economiche per fionda.
+Armi semplici comuni,Lucan Ferrario,G1:12 totali; G2:12 totali; G3:10 totali; G4:9 totali; G5:8 totali; G6:6 totali; G7:5 totali,0,gold,Stock misto di armi semplici; prezzo in base all’arma.
+Armi da guerra comuni,Lucan Ferrario,G1:8 totali; G2:8 totali; G3:7 totali; G4:7 totali; G5:6 totali; G6:5 totali; G7:4 totali,0,gold,Stock misto di armi marziali comuni; prezzo in base all’arma.
+Armature leggere comuni,Lucan Ferrario,G1:6; G2:6; G3:5; G4:5; G5:4; G6:3; G7:3,0,gold,Armature leggere comuni; prezzo in base al modello.
+Armature medie comuni,Lucan Ferrario,G1:4; G2:4; G3:4; G4:3; G5:3; G6:2; G7:2,0,gold,Armature medie comuni; prezzo in base al modello.
+Scudi leggeri/pesanti,Lucan Ferrario,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,0,gold,Scudi comuni; prezzo in base al modello.
+Riparazioni comuni,Lucan Ferrario,G1:available; G2:available; G3:available; G4:available; G5:slowed; G6:slowed; G7:backlog,0,gold,"Riparazioni di armi e armature, costo variabile."
+Armature leggere perfette,Septimus Varo,G1:2; G2:2; G3:2; G4:2; G5:1; G6:1; G7:1,150,gold,Armatura leggera perfetta; prezzo base armatura + 150 mo.
+Armature medie perfette,Septimus Varo,G1:1; G2:1; G3:1; G4:1; G5:1; G6:1; G7:0,150,gold,Armatura media perfetta; prezzo base armatura + 150 mo.
+Armatura pesante comune,Septimus Varo,G1:1; G2:1; G3:1; G4:1; G5:1; G6:0; G7:0,0,gold,Armatura pesante comune; prezzo in base al modello.
+Armature leggere comuni,Septimus Varo,G1:5; G2:5; G3:5; G4:4; G5:4; G6:3; G7:2,0,gold,"Armature leggere comuni, qualità migliore del mercato."
+Armature medie comuni,Septimus Varo,G1:3; G2:3; G3:3; G4:3; G5:2; G6:2; G7:1,0,gold,Armature medie comuni.
+Scudi perfetti,Septimus Varo,G1:2; G2:2; G3:2; G4:2; G5:1; G6:1; G7:1,150,gold,Scudi perfetti; prezzo base scudo + 150 mo.
+Armi da guerra comuni,Septimus Varo,G1:6; G2:6; G3:6; G4:5; G5:5; G6:4; G7:3,0,gold,Armi marziali comuni per guardie e nobili.
+Ascia da guerra nanica,Borin Martelferro,G1:2; G2:2; G3:1; G4:1; G5:0; G6:0; G7:1,30,gold,Arma nanica tradizionale.
+Urgrosh nanico,Borin Martelferro,G1:1; G2:1; G3:1; G4:1; G5:0; G6:0; G7:0,50,gold,Arma doppia nanica.
+Martello da guerra,Borin Martelferro,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,12,gold,Martello da guerra robusto.
+Asce perfette,Borin Martelferro,G1:1; G2:1; G3:1; G4:1; G5:1; G6:0; G7:0,306,gold,Ascia perfetta; include +300 mo da arma perfetta.
+Martello da guerra perfetto,Borin Martelferro,G1:1; G2:1; G3:1; G4:1; G5:0; G6:0; G7:0,312,gold,Martello da guerra perfetto; include +300 mo da arma perfetta.
+Spada corta perfetta,Borin Martelferro,G1:1; G2:1; G3:1; G4:1; G5:0; G6:0; G7:0,310,gold,Spada corta perfetta; include +300 mo da arma perfetta.
+Armi semplici comuni,Borin Martelferro,G1:6; G2:6; G3:5; G4:4; G5:3; G6:2; G7:2,0,gold,Stock misto di armi semplici; prezzo in base all’arma.
+Riparazioni perfette,Borin Martelferro,G1:available; G2:available; G3:slowed if robbed; G4:slowed; G5:limited; G6:limited; G7:backlog,0,gold,Riparazioni di alta qualità.
+Commissioni senza anticipo,Borin Martelferro,G1:none; G2:none; G3:only after tools recovered; G4:only after tools recovered; G5:only after tools recovered; G6:only after tools recovered; G7:only after tools recovered,0,gold,Disponibile solo come favore se i player recuperano gli attrezzi.
+Armatura imbottita,Mercato / fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,5,gold,Armatura leggera economica.
+Armatura di cuoio,Mercato / fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,10,gold,Armatura leggera comune.
+Cuoio borchiato,Fabbri,G1:5; G2:5; G3:5; G4:4; G5:4; G6:3; G7:2,25,gold,Armatura leggera rinforzata.
+Giaco di maglia,Fabbri,G1:4; G2:4; G3:4; G4:3; G5:3; G6:2; G7:1,100,gold,Armatura media flessibile.
+Corazza di scaglie,Fabbri,G1:3; G2:3; G3:3; G4:3; G5:2; G6:2; G7:1,50,gold,Armatura media a scaglie.
+Corazza di piastre,Fabbri,G1:2; G2:2; G3:2; G4:2; G5:1; G6:1; G7:1,200,gold,Armatura media resistente.
+Cotta di maglia,Fabbri,G1:3; G2:3; G3:3; G4:3; G5:2; G6:1; G7:1,150,gold,Armatura media comune tra combattenti.
+Pettorale,Septimus Varo,G1:1; G2:1; G3:1; G4:1; G5:1; G6:0; G7:0,200,gold,"Pettorale metallico, costoso e richiesto."
+Armatura completa,Solo ordinazione / nobili,G1:0; G2:0; G3:0; G4:0; G5:0; G6:0; G7:0,1500,gold,Non disponibile da banco.
+Scudo leggero di legno,Mercato / fabbri,G1:8; G2:8; G3:7; G4:7; G5:6; G6:5; G7:4,3,gold,Scudo leggero economico.
+Scudo leggero di metallo,Fabbri,G1:6; G2:6; G3:6; G4:5; G5:5; G6:4; G7:3,9,gold,Scudo leggero più resistente.
+Scudo pesante di legno,Mercato / fabbri,G1:6; G2:6; G3:6; G4:5; G5:5; G6:4; G7:3,7,gold,Scudo pesante comune.
+Scudo pesante di metallo,Fabbri,G1:6; G2:6; G3:6; G4:5; G5:4; G6:3; G7:2,20,gold,Scudo pesante robusto.
+Scudo torre,Septimus Varo,G1:1; G2:1; G3:1; G4:1; G5:0; G6:0; G7:0,30,gold,"Scudo torre, ingombrante e poco comune."

@@ -1,0 +1,133 @@
+item,seller,stock,price,piece_type,short_description
+Contratto del Tessitore - favore minore,Arach-Sul Il Tessitore,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,300,silver,Mercato interno. Non è un oggetto: Arach-Sul concede un favore minore in cambio di debito scritto. Prezzo alto perché compra accesso e silenzio.
+Contratto del Tessitore - protezione per una notte,Arach-Sul Il Tessitore,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,700,silver,Mercato interno. Protezione discreta nel mercato nero o nei tunnel per una notte. Non protegge da guardie cittadine o da debiti già contratti.
+Sigillo di seta nera,Arach-Sul Il Tessitore,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,500,silver,"Mercato interno. Lasciato a un venditore interno, permette di essere ascoltati senza venire scacciati. Non garantisce acquisto."
+Mantello di seta ragnesca,Arach-Sul Il Tessitore,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,1600,silver,Oggetto magico minore del mercato interno. Bonus circostanziale a Stealth nei tunnel; malus nascosto: insetti e ragni comuni ignorano meno il portatore.
+Anello del debito silenzioso,Arach-Sul Il Tessitore,G5:0; G6:0; G7:0; G8:1; G9:1; G10:1,2200,silver,"Oggetto maledetto, mercato interno. Permette una volta di evitare un interrogatorio magico minore; malus non dichiarato: Arach-Sul sa quando viene usato."
+Filo di ritorno del Tessitore,Arach-Sul Il Tessitore,G5:0; G6:0; G7:0; G8:1; G9:1; G10:1,1800,silver,"Oggetto raro, mercato interno. Un filo nero guida verso l'uscita più vicina dei tunnel. Si spezza se il possessore tradisce un patto col mercato."
+Permesso d'accesso al mercato interno,Veyra Nhal,G5:2; G6:3; G7:3; G8:3; G9:3; G10:4,150,silver,"Documento non scritto: una parola chiave, un gesto e un volto ricordato da Veyra. Necessario per vedere oggetti più potenti."
+Permesso d'accesso temporaneo per il gruppo,Veyra Nhal,G5:1; G6:1; G7:1; G8:1; G9:1; G10:2,500,silver,"Permesso collettivo valido una notte. Costoso perché evita test, pedaggi e piccoli ricatti all'ingresso interno."
+"Contratto di non-aggressione, 24 ore",Veyra Nhal,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,250,silver,"Garantisce che i venditori riconosciuti non inizino problemi col gruppo. Non copre furti, debiti o provocazioni."
+Lista dei venditori interni affidabili,Veyra Nhal,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,200,silver,"Informazione scritta in codice. Aiuta a evitare trappole commerciali, ma diventa inutile se mostrata fuori dal mercato."
+Clausola di riscatto,Veyra Nhal,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,400,silver,"Servizio. Se un membro del gruppo viene preso vivo nel mercato, Veyra apre una trattativa invece di lasciare agire la polizia del mercato."
+Invito sigillato per Arach-Sul,Veyra Nhal,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,900,silver,"Mercato interno. Non compra l'aiuto di Arach-Sul, compra solo il diritto di chiederglielo senza insultarlo."
+Scorta armata dentro il mercato,Borso Tre Denti,G5:3; G6:3; G7:3; G8:3; G9:3; G10:3,80,silver,Servizio. Un picchiatore accompagna il gruppo tra bancarelle e gallerie per un'ora. Non entra nel mercato interno.
+Recupero merce rubata nel mercato,Borso Tre Denti,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,200,silver,Servizio. Borso prova a recuperare un oggetto rubato dentro il mercato. Non garantisce condizioni perfette.
+Manganello rinforzato,Borso Tre Denti,G5:8; G6:8; G7:8; G8:7; G9:7; G10:6,4,silver,Arma semplice da sicurezza. Prezzo PF1e degradato e maggiorato dal mercato nero.
+Scudo pesante ammaccato,Borso Tre Denti,G5:4; G6:4; G7:3; G8:3; G9:3; G10:2,10,silver,"Scudo usato, robusto ma brutto. Nessun bonus magico."
+Armatura di cuoio rattoppata,Borso Tre Denti,G5:5; G6:5; G7:4; G8:4; G9:3; G10:3,15,silver,"Armatura leggera usata. Odora di muffa e sudore, ma funziona."
+Elmo da guardia senza stemma,Borso Tre Denti,G5:6; G6:6; G7:5; G8:5; G9:4; G10:4,6,silver,Elmo rimosso da uniformi o carichi. Utile per travestimenti rozzi.
+Fischietto della sicurezza del mercato,Borso Tre Denti,G5:3; G6:3; G7:3; G8:2; G9:2; G10:2,50,silver,Oggetto non magico. Richiama attenzione di Borso se usato nel mercato; usarlo a vuoto crea debito.
+Manette nere dei Muta,I Fratelli Muta,G5:4; G6:4; G7:4; G8:3; G9:3; G10:3,80,silver,"Manette rinforzate, non magiche ma difficili da forzare. Vendute solo a chi non ha debiti aperti."
+Bavaglio cucito dei Muta,I Fratelli Muta,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,120,silver,Oggetto inquietante non magico. Impone penalità narrative a parlare/castare finché resta stretto.
+Corda silenziosa,I Fratelli Muta,G5:5; G6:5; G7:4; G8:4; G9:3; G10:3,40,silver,Corda nera trattata con cera. Non fa rumore su pietra bagnata; nessun effetto magico.
+Servizio: intimidazione muta,I Fratelli Muta,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,300,silver,"Servizio rischioso. I Muta consegnano un messaggio senza parlare. Se il bersaglio è protetto, il prezzo triplica."
+Gesso nero da marcatura,I Fratelli Muta,G5:8; G6:8; G7:8; G8:7; G9:7; G10:7,5,silver,Usato per segnare porte e debitori nel mercato. Segno riconosciuto solo dagli abitanti del sottosuolo.
+Voce fresca sui movimenti di Aulus,Mira dei Sussurri,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,80,silver,Informazione. Non è prova: è una voce verificabile con indagine. Cambia ogni giorno.
+Nome di un compratore anonimo,Mira dei Sussurri,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,60,silver,Informazione su chi compra merce specifica nel mercato nero. Mira non garantisce che sia il nome vero.
+Mappa incompleta dei tunnel,Mira dei Sussurri,G5:3; G6:3; G7:3; G8:3; G9:2; G10:2,120,silver,Mappa utile ma incompleta. Meglio se usata con Nico Lanterna.
+Segreto minore su un mercante di superficie,Mira dei Sussurri,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,100,silver,"Informazione sociale/commerciale. Può aiutare in negoziazioni, ma non sostituisce prove."
+Sussurro per il paladino,Mira dei Sussurri,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,150,silver,"Informazione mirata su chi finge legalità. Utile per un paladino, ma sempre ambigua."
+Lista di tre bugie probabili,Mira dei Sussurri,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,90,silver,Mira indica tre frasi che qualcuno probabilmente dirà e perché potrebbero essere false.
+Falso indizio confezionato,Mira dei Sussurri,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,200,silver,Servizio pericoloso. Mira crea una pista falsa credibile. Potrebbe ritorcersi contro i player.
+Cambio monete senza domande,Kharim il Pesatore,G5:available; G6:available; G7:available; G8:available; G9:available; G10:available,10,percent,Servizio. Trattiene il 10% del valore cambiato. Non vende informazioni sul cliente.
+Valutazione monete false,Kharim il Pesatore,G5:available; G6:available; G7:available; G8:available; G9:available; G10:available,25,silver,Servizio tecnico. Più affidabile di molti gioiellieri di superficie.
+Gemma comune di scambio,Kharim il Pesatore,G5:10; G6:10; G7:10; G8:9; G9:9; G10:8,30,silver,Gemma usata come valuta non tracciabile. Prezzo più alto del normale per anonimato.
+Gemma nera non tagliata,Kharim il Pesatore,G5:4; G6:4; G7:4; G8:3; G9:3; G10:3,120,silver,Pietra usata nel mercato interno per pegni e debiti. Nessun potere magico sicuro.
+Pesi truccati da banco,Kharim il Pesatore,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,180,silver,"Oggetto illegale. Dà vantaggio narrativo per truffe commerciali, ma se scoperto crea guai."
+Moneta segnata del mercato interno,Kharim il Pesatore,G5:6; G6:6; G7:6; G8:6; G9:5; G10:5,70,silver,Token riconosciuto da venditori interni minori. Non ha valore fuori dal mercato nero.
+Anello del pegno pesato,Kharim il Pesatore,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,900,silver,Oggetto maledetto leggero. Permette di garantire un debito; malus nascosto: il creditore percepisce se il debitore fugge dalla città.
+Bilancia delle bugie piccole,Kharim il Pesatore,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,1400,silver,"Mercato interno. Oggetto magico minore: vibra davanti a menzogne commerciali evidenti, ma ignora mezze verità."
+Contratto di debito trasferibile,Kharim il Pesatore,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,250,silver,Documento sporco. Permette di vendere un debito a terzi. Molto rischioso se usato male.
+Cura illegale ferite leggere,Sibilla Rossa,G5:6; G6:6; G7:6; G8:6; G9:6; G10:6,80,silver,Servizio. Cura senza fare domande. Costa più di una cura legale perché protegge identità e ferite sospette.
+Cura illegale ferite gravi,Sibilla Rossa,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,300,silver,Servizio raro per la fase 1. Non sostituisce resurrezione o miracoli.
+Rimozione freccia/coltello senza denuncia,Sibilla Rossa,G5:3; G6:3; G7:3; G8:3; G9:3; G10:3,120,silver,"Servizio chirurgico. Se fallito o affrettato, lascia cicatrice e penalità temporanee."
+Pozione cura ferite leggere in ceramica,Sibilla Rossa,G5:4; G6:4; G7:4; G8:3; G9:3; G10:3,70,silver,"Prezzo aumentato da mercato nero. Ceramica, nessun sovrapprezzo vetro."
+Pozione cura ferite leggere in ampolla di vetro rosso,Sibilla Rossa,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,120,silver,Base + mercato nero + 50 silver per ampolla di vetro pregiato.
+Unguento cicatrizzante sporco,Sibilla Rossa,G5:6; G6:6; G7:5; G8:5; G9:4; G10:4,35,silver,Aiuta guarigione narrativa; malus nascosto: brucia come ferro caldo e lascia odore riconoscibile.
+Sangue coagulante in fiala,Sibilla Rossa,G5:3; G6:3; G7:3; G8:2; G9:2; G10:2,90,silver,Oggetto alchemico/medico. Stabilizza un morente con prova appropriata.
+Amuleto del battito falso,Sibilla Rossa,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,1000,silver,"Oggetto maledetto, mercato interno medico. Può simulare morte per pochi minuti; malus: chi lo usa sogna la propria autopsia."
+Occhio di vetro diagnostico,Sibilla Rossa,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,500,silver,"Strumento medico-magico. Aiuta a individuare veleno o malattia, ma è fatto di vetro pregiato e va protetto."
+Benedizione clandestina minore,Padre Senza Campana,G5:3; G6:3; G7:3; G8:3; G9:3; G10:3,40,silver,Servizio religioso non ufficiale. Non sostituisce magia divina certa; dà conforto e vantaggio narrativo se appropriato.
+Confessione senza nome,Padre Senza Campana,G5:available; G6:available; G7:available; G8:available; G9:available; G10:available,20,silver,Servizio. Il Padre ascolta e non chiede identità. Potrebbe sapere troppo.
+Acqua benedetta di provenienza incerta,Padre Senza Campana,G5:4; G6:4; G7:4; G8:3; G9:3; G10:3,30,silver,Acqua benedetta più cara del normale per reperibilità e discrezione. Non sempre è stata benedetta da un tempio ufficiale.
+Medaglione senza santo,Padre Senza Campana,G5:5; G6:5; G7:5; G8:4; G9:4; G10:4,25,silver,Oggetto religioso anonimo. Utile per chi non può portare simboli riconoscibili.
+Preghiera scritta contro la paura,Padre Senza Campana,G5:8; G6:8; G7:8; G8:8; G9:8; G10:8,5,silver,"Pergamena non magica. Può aiutare roleplay, non dà bonus meccanico fisso."
+Campanella senza batacchio,Padre Senza Campana,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,250,silver,"Oggetto maledetto leggero. Se agitata non suona, ma può attirare chi non dovrebbe sentire."
+Reliquia falsa ma potente nella testa di chi la porta,Padre Senza Campana,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,150,silver,Oggetto ambiguo. Nessun potere garantito. Il Padre non conferma né nega.
+Fuoco dell'alchimista rinforzato,Nereth Kaul,G5:4; G6:4; G7:4; G8:3; G9:3; G10:2,40,silver,Mercato interno. Versione più costosa e instabile. Non spiegare troppo ai player finché non lo usano.
+Acido nero in ampolla ceramica,Nereth Kaul,G5:5; G6:5; G7:4; G8:4; G9:3; G10:3,25,silver,Alchemico corrosivo. Ceramica; nessun sovrapprezzo vetro.
+Acido nero in ampolla di vetro,Nereth Kaul,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,75,silver,"Stesso acido, +50 silver per ampolla di vetro pregiato."
+Fumo cieco,Nereth Kaul,G5:5; G6:5; G7:4; G8:4; G9:3; G10:3,50,silver,Oggetto alchemico da fuga: nube irritante. Può colpire anche gli alleati se usato male.
+Colla da ossa calda,Nereth Kaul,G5:4; G6:4; G7:4; G8:3; G9:3; G10:2,60,silver,"Alchemico adesivo. Buono per trappole, porte, riparazioni mostruose."
+Veleno soporifero fantasy,Nereth Kaul,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,220,silver,Mercato interno. Veleno narrativo non realistico. Malus: odore dolciastro riconoscibile da chi conosce Nereth.
+Siero del coraggio sporco,Nereth Kaul,G5:2; G6:2; G7:2; G8:1; G9:1; G10:1,300,silver,"Oggetto maledetto leggero. Bonus temporaneo contro paura; malus nascosto: dopo l'effetto, il personaggio trema e parla troppo."
+Elisir della voce rubata,Nereth Kaul,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,700,silver,"Mercato interno. Permette di imitare una voce sentita; malus: per un'ora dopo, la voce vera sembra estranea."
+Pozione invisibilità difettosa in vetro,Nereth Kaul,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,750,silver,"Mercato interno, accesso anticipato. +50 silver vetro incluso. Malus non dichiarato: l'ombra resta visibile con luce forte."
+Mutageno da tunnel,Nereth Kaul,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,900,silver,Oggetto alchemico potente. Vantaggio fisico temporaneo; malus nascosto: sensibilità alla luce per alcune ore.
+Fiala mangia-ruggine,Nereth Kaul,G5:3; G6:3; G7:3; G8:2; G9:2; G10:2,90,silver,Scioglie ruggine e indebolisce metallo rovinato. Utile su serrature vecchie.
+Bomba nauseante piccola,Nereth Kaul,G5:3; G6:3; G7:2; G8:2; G9:2; G10:1,120,silver,"Oggetto alchemico. Forte in spazi chiusi, rischioso in gruppo."
+Guanti del ladro gentile,Eshka Vetro-Nero,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,1400,silver,Mercato interno. Bonus minore a Sleight of Hand/Disable Device. Malus nascosto: le mani tremano davanti a offerte sincere.
+Mantello della soglia,Eshka Vetro-Nero,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,1800,silver,Mercato interno. Aiuta Stealth nei passaggi bui. Maledizione lieve: il portatore tende a fermarsi sulle soglie.
+Anello del passo laterale,Eshka Vetro-Nero,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,2400,silver,Oggetto magico per ladro/stregone. Una volta al giorno breve scatto/fuga narrativa. Malus: lascia una scia fredda percepibile.
+Bracciali della mira sporca,Eshka Vetro-Nero,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,2200,silver,Per ranged o ladro. Bonus minore a un colpo preparato. Malus nascosto: penalità sociale se notati da guardie addestrate.
+Daga +1 senza padrone,Eshka Vetro-Nero,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,2600,silver,Mercato interno. Prezzo alto per accesso anticipato. Malus possibile: sogna vecchi proprietari morti.
+Spada corta +1 scheggiata,Eshka Vetro-Nero,G5:0; G6:0; G7:0; G8:1; G9:1; G10:1,2800,silver,"Mercato interno. Arma magica anticipata. Malus nascosto: se tira 1 naturale, attira attenzione sonora innaturale."
+Amuleto della ferita chiusa,Eshka Vetro-Nero,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,1600,silver,Per frontliner. Aiuta stabilizzazione/guarigione minore. Malus: la ferita lascia sempre un segno scuro.
+"Bacchetta ray of enfeeblement, 8 cariche",Eshka Vetro-Nero,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,900,silver,"Per stregone/ladro-stregone. Bacchetta usata, accesso anticipato e prezzo nero."
+"Bacchetta magic missile, 10 cariche",Eshka Vetro-Nero,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,1100,silver,"Per stregone. Oggetto usato, poche cariche. Prezzo alto per affidabilità."
+Perla di potere incrinata I,Eshka Vetro-Nero,G5:0; G6:0; G7:0; G8:1; G9:1; G10:1,2000,silver,Per caster. Recupera slot basso ma ha difetto: 1 volta su 6 dà mal di testa e rumore arcano.
+Cintura del ferro nervoso,Eshka Vetro-Nero,G5:0; G6:0; G7:0; G8:1; G9:1; G10:1,2400,silver,Per guerriero. Bonus fisico minore/homebrew; malus: irritabilità e svantaggio narrativo a restare calmi.
+Ciondolo della mano rapida,Eshka Vetro-Nero,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,900,silver,"Per ladro/stregone. Piccolo bonus a iniziative o piccoli gesti, a discrezione DM. Malus: attratto da serrature."
+Olio per arma +1 temporaneo in vetro,Eshka Vetro-Nero,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,450,silver,Mercato interno. +50 silver vetro incluso. Effetto temporaneo; molto caro perché fa accedere presto a danno magico.
+Olio benedetto rubato in vetro,Eshka Vetro-Nero,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,500,silver,Per paladino o contro non morti. +50 silver vetro. Provenienza sospetta: potrebbe causare problemi col tempio.
+Rifinitura grezza di osso mostruoso,Olma la Tessicarne,G5:available; G6:available; G7:available; G8:available; G9:available; G10:available,150,silver,"Mercato interno. Trasforma ossa strane in amuleto, impugnatura o rinforzo. Nessun bonus garantito senza materiale buono."
+Rifinitura drop di Arthemol - base,Olma la Tessicarne,G5:0; G6:0; G7:0; G8:0; G9:1; G10:1,300,silver,Disponibile solo dopo aver portato materiale adatto. Serve a preparare item grezzi da rifinire.
+Impugnatura d'osso cucito,Olma la Tessicarne,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,120,silver,Rinforzo per arma. Effetto minimo/homebrew. Malus: odore di carne vecchia se bagnata.
+Amuleto di vertebra cava,Olma la Tessicarne,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,650,silver,Oggetto maledetto minore. Bonus narrativo contro paura da non morti; malus: sogni di fosse comuni.
+Cappa di pelle rattoppata,Olma la Tessicarne,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,850,silver,Armatura/indumento inquietante. Aiuta intimidazione nei bassifondi; penalizza reazioni in quartieri nobili.
+Filo chirurgico nero,Olma la Tessicarne,G5:6; G6:6; G7:6; G8:5; G9:5; G10:5,40,silver,Materiale per riparazioni macabre e cure illegali.
+Occhio secco da sentinella,Olma la Tessicarne,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,1000,silver,Oggetto inquietante. Può essere usato come allarme minore; malus: a volte guarda cose inutili.
+Dente enorme forato,Olma la Tessicarne,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,250,silver,Materiale da crafting per arma o amuleto. Non magico finché non lavorato.
+Corazza di cuoio rinforzata con osso,Olma la Tessicarne,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,700,silver,Armatura leggera modificata. Buona per chi accetta penalità sociali evidenti.
+Talismano della carne ostinata,Olma la Tessicarne,G5:0; G6:0; G7:1; G8:1; G9:1; G10:1,1200,silver,Maledetto. Aiuta a non cadere la prima volta che si arriva a 0 PF; malus: cicatrice nuova permanente.
+Addestramento: colpo sporco,Zhara delle Lame Basse,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,150,silver,"Servizio. Una sessione di training dà spunto tattico, non talento gratuito. Utile per ladro/guerriero."
+Addestramento: difendersi in vicolo,Zhara delle Lame Basse,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,150,silver,Servizio. Aiuta roleplay/tattiche in spazi stretti.
+Lama curva drow non magica,Zhara delle Lame Basse,G5:3; G6:3; G7:3; G8:2; G9:2; G10:2,80,silver,Arma rara in superficie ma non magica. Prezzo alto per provenienza.
+Pugnale bilanciato da lancio,Zhara delle Lame Basse,G5:8; G6:8; G7:7; G8:7; G9:6; G10:6,6,silver,"Pugnale migliore del comune, non masterwork."
+Daga avvelenata scenica,Zhara delle Lame Basse,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,120,silver,Arma intimidatoria con sostanza fantasy blanda; non includere dettagli realistici di veleno.
+Spada corta annerita,Zhara delle Lame Basse,G5:3; G6:3; G7:3; G8:2; G9:2; G10:2,60,silver,"Spada non magica, buona per non riflettere luce."
+Buckler da duello,Zhara delle Lame Basse,G5:4; G6:4; G7:4; G8:3; G9:3; G10:3,15,silver,Buckler leggero da vicolo. Prezzo PF1e ridotto e maggiorato.
+Stivali da passo basso,Zhara delle Lame Basse,G5:2; G6:2; G7:2; G8:2; G9:1; G10:1,300,silver,Oggetto minore non pienamente magico. Aiuta a muoversi in tunnel bagnati.
+Lama +1 con nome raschiato,Zhara delle Lame Basse,G5:0; G6:0; G7:0; G8:1; G9:1; G10:1,3000,silver,Mercato interno. Arma magica anticipata. Malus nascosto: vecchi nemici potrebbero riconoscerne la forma.
+Guanto del paracolpo,Zhara delle Lame Basse,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,1000,silver,Per guerriero/ladro. Aiuta una difesa narrativa contro un colpo leggero. Malus: pesante e vistoso.
+Nastro rosso da sfida,Zhara delle Lame Basse,G5:5; G6:5; G7:5; G8:4; G9:4; G10:4,20,silver,Oggetto sociale drow. Chi lo porta nel mercato interno comunica disponibilità al duello.
+Guida fino al mercato esterno,Nico Lanterna,G5:4; G6:4; G7:4; G8:4; G9:4; G10:4,40,silver,"Servizio. Nico accompagna fino alle bancarelle sicure, senza entrare nella nebbia residenziale."
+Guida fino al mercato interno,Nico Lanterna,G5:1; G6:2; G7:2; G8:2; G9:2; G10:2,120,silver,Servizio. Richiede parola chiave o permesso di Veyra. Nico parla troppo ma conosce le trappole.
+Lanterna a vetri colorati,Nico Lanterna,G5:3; G6:3; G7:3; G8:3; G9:2; G10:2,80,silver,Lanterna modificata. Aiuta a seguire segni invisibili a chi non conosce il mercato.
+Mappa falsa ma utile per il primo tratto,Nico Lanterna,G5:5; G6:5; G7:5; G8:4; G9:4; G10:4,25,silver,Mappa imprecisa ma non letale. Nico giura sia quasi vera.
+Mappa corretta del secondo livello,Nico Lanterna,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,300,silver,Costosa perché evita trappole e vicoli morti. Non copre le abitazioni interne.
+Gesso da tunnel,Nico Lanterna,G5:12; G6:12; G7:12; G8:10; G9:10; G10:10,2,silver,Segna muri umidi senza sparire subito.
+Maschera contro nebbia bassa,Nico Lanterna,G5:3; G6:3; G7:3; G8:2; G9:2; G10:2,60,silver,Aiuta in aree maleodoranti e nebbiose. Non protegge da veleni veri.
+Chiave inutile ma convincente,Nico Lanterna,G5:8; G6:8; G7:8; G8:8; G9:7; G10:7,5,silver,"Cianfrusaglia. Può distrarre o far ridere qualcuno, ma non apre quasi nulla."
+Fischio da smarrimento,Nico Lanterna,G5:4; G6:4; G7:4; G8:3; G9:3; G10:3,30,silver,"Se usato nei tunnel, Nico può sentirlo se è vicino. Anche altri potrebbero sentirlo."
+Messaggio cantato anonimo,Lyr Mezza-Notte,G5:3; G6:3; G7:3; G8:3; G9:3; G10:3,50,silver,"Servizio. Lyr consegna un messaggio come strofa, senza nominare il mittente."
+Canzone per rovinare reputazione,Lyr Mezza-Notte,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,200,silver,Servizio sociale. Funziona lentamente; può ritorcersi contro.
+Codice musicale da taverna,Lyr Mezza-Notte,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,80,silver,Permette di comunicare frasi semplici tramite ritornelli e battiti.
+Notizia poetica su un nobile,Lyr Mezza-Notte,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,120,silver,Informazione ambigua su nobili o clienti del mercato. Non è prova.
+Flauto sottile drow,Lyr Mezza-Notte,G5:2; G6:2; G7:2; G8:2; G9:2; G10:1,90,silver,Strumento raro in superficie; non magico.
+Pergamena di voce alterata,Lyr Mezza-Notte,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,350,silver,Oggetto minore. Cambia la voce per una scena; non supera controlli magici seri.
+Ninna nanna della menzogna,Lyr Mezza-Notte,G5:0; G6:1; G7:1; G8:1; G9:1; G10:1,700,silver,Oggetto/servizio maledetto. Aiuta a rendere credibile una bugia; malus: il cliente sogna la bugia come vera.
+Canto per coprire un incantesimo,Lyr Mezza-Notte,G5:1; G6:1; G7:1; G8:1; G9:1; G10:1,250,silver,Servizio utile a stregoni discreti. Non garantisce successo contro guardie arcane attente.
+Attrezzi da scasso rubati,Gavro il Topo Pulito,G5:3; G6:3; G7:3; G8:2; G9:2; G10:2,50,silver,"Kit da scasso non garantito. Se fallisce male, Gavro nega di conoscerlo."
+Uniforme da guardia incompleta,Gavro il Topo Pulito,G5:2; G6:2; G7:2; G8:1; G9:1; G10:1,120,silver,"Travestimento rischioso. Manca sempre un dettaglio: fibbia, sigillo o cucitura."
+Mantello da facchino dei magazzini,Gavro il Topo Pulito,G5:4; G6:4; G7:4; G8:3; G9:3; G10:3,40,silver,Travestimento utile nei magazzini. Sporco vero incluso.
+Chiave copiata - porta comune,Gavro il Topo Pulito,G5:2; G6:2; G7:2; G8:2; G9:2; G10:2,100,silver,"Chiave per porta specifica, se il cliente porta impronta o modello."
+Chiave casuale di guardia,Gavro il Topo Pulito,G5:5; G6:5; G7:4; G8:4; G9:3; G10:3,20,silver,Probabilmente inutile. Gavro giura che prima o poi apre qualcosa.
+Mappa rubata del quartiere magazzini,Gavro il Topo Pulito,G5:2; G6:2; G7:2; G8:1; G9:1; G10:1,180,silver,Mappa vecchia ma utile. Alcune uscite sono ormai chiuse.
+Borsa con doppio fondo,Gavro il Topo Pulito,G5:6; G6:6; G7:6; G8:5; G9:5; G10:4,25,silver,Oggetto da contrabbando. Non magico.
+Dado truccato,Gavro il Topo Pulito,G5:10; G6:10; G7:10; G8:9; G9:9; G10:9,5,silver,Oggetto da gioco illegale. Perfetto per mettersi nei guai.
+Coltello da stivale,Gavro il Topo Pulito,G5:8; G6:8; G7:7; G8:7; G9:6; G10:6,8,silver,"Piccolo coltello nascosto. Non speciale, ma comodo."
+Specchietto da angolo,Gavro il Topo Pulito,G5:6; G6:6; G7:5; G8:5; G9:4; G10:4,20,silver,Strumento per guardare oltre angoli e sotto porte.
+Bottiglia di alcol vietato,Gavro il Topo Pulito,G5:20; G6:20; G7:18; G8:18; G9:15; G10:15,8,silver,Alcol illegale del sottosuolo. Effetto narrativo; usarlo spesso crea problemi.
+Oggetto rubato casuale,Gavro il Topo Pulito,G5:6; G6:6; G7:6; G8:5; G9:5; G10:5,varies,silver,"Cianfrusaglia rubata: anelli, fibbie, coltelli, piccoli utensili. Può contenere indizi per caso o per scelta del DM."

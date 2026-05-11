@@ -1,0 +1,211 @@
+item,seller,stock,price,piece_type,short_description
+Armi semplici comuni,Decimus Varian,G1:28; G2:28; G3:26; G4:24; G5:22; G6:20; G7:18,varies,silver,"Categoria: club, lancia, pugnale, mazza leggera, morningstar e simili. Prezzi PF1e ridotti di una moneta."
+Armi da guerra comuni - no naniche - no orientali - no esotiche,Decimus Varian,G1:16; G2:16; G3:15; G4:14; G5:12; G6:11; G7:10,varies,silver,"Categoria: spade, asce, martelli e armi da guerra standard. Esclude armi naniche, orientali o esotiche."
+Armi da tiro comuni,Decimus Varian,G1:10; G2:10; G3:9; G4:8; G5:7; G6:6; G7:5,varies,silver,"Categoria: archi corti, archi lunghi, balestre leggere e pesanti. Stock migliore degli indipendenti."
+Pugnale,Decimus Varian,G1:18; G2:18; G3:17; G4:15; G5:14; G6:13; G7:12,2,silver,Arma semplice; prezzo PF1e abbassato da gp a sp.
+Spada corta,Decimus Varian,G1:8; G2:8; G3:8; G4:7; G5:6; G6:6; G7:5,10,silver,Arma marziale leggera; venduta con registri ordinati.
+Spada lunga,Decimus Varian,G1:5; G2:5; G3:5; G4:5; G5:4; G6:4; G7:3,15,silver,Arma marziale comune; canale di rifornimento protetto.
+Ascia da battaglia,Decimus Varian,G1:4; G2:4; G3:4; G4:3; G5:3; G6:2; G7:2,10,silver,"Arma da guerra standard, non specialità nanica."
+Martello da guerra,Decimus Varian,G1:4; G2:4; G3:3; G4:3; G5:3; G6:2; G7:2,12,silver,Arma da guerra; venduta soprattutto a guardie private.
+Lancia,Decimus Varian,G1:12; G2:12; G3:11; G4:11; G5:10; G6:10; G7:9,2,silver,Arma economica da guardia e carovana.
+Balestra leggera,Decimus Varian,G1:4; G2:4; G3:4; G4:3; G5:3; G6:3; G7:2,35,silver,Arma a distanza; disponibilità controllata ma stabile.
+Balestra pesante,Decimus Varian,G1:2; G2:2; G3:2; G4:2; G5:1; G6:1; G7:1,50,silver,Arma pesante; venduta solo a clienti presentabili.
+"Dardi da balestra, 10",Decimus Varian,G1:20; G2:20; G3:18; G4:16; G5:15; G6:13; G7:12,1,silver,Munizioni standard per balestra.
+"Frecce, 20",Decimus Varian,G1:24; G2:24; G3:22; G4:20; G5:18; G6:16; G7:14,1,silver,Munizioni comuni; stock ancora buono.
+Armature leggere comuni,Decimus Varian,G1:8; G2:8; G3:7; G4:6; G5:6; G6:5; G7:4,varies,silver,"Categoria: imbottita, cuoio, cuoio borchiato. Prezzi PF1e ridotti di una moneta."
+Armature medie comuni,Decimus Varian,G1:5; G2:5; G3:5; G4:4; G5:4; G6:3; G7:3,varies,silver,"Categoria: hide, scale mail, chain shirt e simili. No armature speciali o masterwork."
+Corazza di cuoio borchiato,Decimus Varian,G1:3; G2:3; G3:3; G4:2; G5:2; G6:2; G7:2,25,silver,Armatura leggera; venduta preferibilmente a clienti raccomandati.
+Giaco di maglia,Decimus Varian,G1:2; G2:2; G3:2; G4:2; G5:1; G6:1; G7:1,100,silver,Armatura comune ma costosa; prezzo PF1e abbassato.
+Scudi comuni,Decimus Varian,G1:12; G2:12; G3:11; G4:10; G5:9; G6:8; G7:7,varies,silver,"Categoria: buckler, scudi leggeri, scudi pesanti. No materiali speciali."
+Scudo leggero di legno,Decimus Varian,G1:6; G2:6; G3:5; G4:5; G5:4; G6:4; G7:3,3,silver,Scudo economico; stock stabile fino al giorno 7.
+Kit manutenzione armi,Decimus Varian,G1:10; G2:10; G3:9; G4:8; G5:7; G6:6; G7:5,5,silver,"Olio, panni, pietra per affilare e piccoli ricambi. Prezzo da campagna, non listino puro PF1e."
+Armi usate da guardia privata,Decimus Varian,G1:0; G2:0; G3:2; G4:2; G5:3; G6:2; G7:2,varies,silver,Armi di seconda mano ritirate da guardie private. Disponibili dal giorno 3.
+"Pozioni comuni in ceramica - cura leggera, resistenza, protezione minore",Flavius Corvin,G1:8; G2:8; G3:7; G4:6; G5:5; G6:4; G7:3,50,silver,"Categoria pozioni di 1° livello base. Prezzo PF1e ridotto; contenitore in ceramica, nessun sovrapprezzo vetro."
+"Pozioni comuni in ampolla di vetro - cura leggera, resistenza, protezione minore",Flavius Corvin,G1:4; G2:4; G3:4; G4:3; G5:2; G6:2; G7:1,100,silver,"Stesse pozioni comuni, ma in vetro pregiato: +50 silver di sovrapprezzo per l'ampolla."
+Pozione cura ferite leggere in ampolla di vetro,Flavius Corvin,G1:5; G2:5; G3:4; G4:4; G5:3; G6:3; G7:2,100,silver,Base 50 silver + 50 silver per ampolla di vetro pregiato.
+Pozione benedizione dell'arma in ampolla di vetro,Flavius Corvin,G1:1; G2:1; G3:1; G4:1; G5:1; G6:0; G7:0,100,silver,Pozione rara per paladini e combattenti; +50 silver per ampolla di vetro.
+Pozioni difensive minori in ceramica,Flavius Corvin,G1:4; G2:4; G3:4; G4:3; G5:3; G6:2; G7:2,50,silver,"Categoria: shield of faith, protection from evil o simili quando disponibili."
+Pozioni utility minori in vetro,Flavius Corvin,G1:3; G2:3; G3:2; G4:2; G5:2; G6:1; G7:1,100,silver,"Categoria: salto, nascondersi, scalare, comprensione linguaggi; +50 silver vetro."
+Pergamene livello 0 comuni,Flavius Corvin,G1:10; G2:10; G3:9; G4:8; G5:7; G6:6; G7:5,13,silver,"Categoria: individuazione del magico, luce, messaggio, lettura del magico. Prezzo PF1e ridotto."
+Pergamene livello 1 comuni,Flavius Corvin,G1:5; G2:5; G3:4; G4:4; G5:3; G6:2; G7:2,25,silver,"Categoria: allarme, scudo, protezione dal male, charme persone se disponibile."
+Pergamena individuazione del magico,Flavius Corvin,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,13,silver,Pergamena investigativa di livello 0; Flavius la trattiene dal giorno 5.
+Pergamena allarme,Flavius Corvin,G1:2; G2:2; G3:2; G4:1; G5:1; G6:1; G7:1,25,silver,Pergamena utile per magazzini e botteghe nervose.
+Fuoco dell'alchimista,Flavius Corvin,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,20,silver,Oggetto alchemico offensivo; ritirato parzialmente dalla vendita pubblica dal giorno 5.
+"Acido, ampolla",Flavius Corvin,G1:6; G2:6; G3:5; G4:5; G5:4; G6:3; G7:3,10,silver,Ampolla alchemica; controllata ma ancora reperibile.
+Bastone fumogeno,Flavius Corvin,G1:6; G2:6; G3:5; G4:4; G5:3; G6:2; G7:2,20,silver,Oggetto alchemico da fuga e copertura; richiesta in aumento.
+Tanglefoot bag,Flavius Corvin,G1:2; G2:2; G3:2; G4:1; G5:1; G6:1; G7:0,50,silver,Oggetto alchemico tattico; costoso e raro.
+Antitossina,Flavius Corvin,G1:3; G2:3; G3:3; G4:2; G5:2; G6:2; G7:1,50,silver,Rimedio costoso; ancora disponibile grazie ai canali protetti.
+"Bacchetta cura ferite leggere, 10 cariche residue",Flavius Corvin,G1:0; G2:0; G3:0; G4:0; G5:1; G6:1; G7:1,150,silver,Oggetto usato e raro; mostrato solo a clienti con denaro o referenze.
+Componenti materiali selezionati,Flavius Corvin,G1:30; G2:30; G3:28; G4:25; G5:22; G6:18; G7:15,5,silver,Componenti scelti per incantatori nobili o clienti protetti.
+Attrezzi comuni da lavoro,Caius Rutilo,G1:30; G2:30; G3:28; G4:25; G5:22; G6:20; G7:18,varies,silver,"Categoria: martelli, seghe, scalpelli, lime, pinze. Scorte protette."
+Ferramenta comune da cantiere,Caius Rutilo,G1:50; G2:50; G3:45; G4:40; G5:35; G6:30; G7:26,varies,copper,"Categoria: chiodi, ganci, anelli, staffe, cerniere. Prezzi bassi ma stock controllato."
+Piede di porco,Caius Rutilo,G1:10; G2:10; G3:9; G4:8; G5:7; G6:7; G7:6,2,silver,Attrezzo comune per porte e casse.
+Martello,Caius Rutilo,G1:16; G2:16; G3:15; G4:13; G5:12; G6:11; G7:10,5,copper,Attrezzo base; prezzo PF1e ridotto.
+"Chiodi da ferro, 10",Caius Rutilo,G1:40; G2:40; G3:36; G4:32; G5:28; G6:24; G7:20,1,copper,Minuteria comune; stock migliore rispetto a Plautia e Borin.
+"Cerniere standard, coppia",Caius Rutilo,G1:18; G2:18; G3:16; G4:14; G5:12; G6:10; G7:8,1,silver,Ferramenta da porte e casse.
+"Ganci e staffe, set da 10",Caius Rutilo,G1:25; G2:25; G3:22; G4:20; G5:18; G6:15; G7:12,1,silver,Materiale da magazzino e cantiere.
+"Catena comune, 3 m",Caius Rutilo,G1:8; G2:8; G3:7; G4:6; G5:5; G6:4; G7:3,30,silver,Catena PF1e 10 ft; prezzo ridotto da gp a sp.
+"Corda di canapa, 15 m",Caius Rutilo,G1:12; G2:12; G3:11; G4:10; G5:9; G6:8; G7:7,1,silver,Corda comune da avventura e lavoro portuale.
+Attrezzi da scasso,Caius Rutilo,G1:2; G2:2; G3:2; G4:1; G5:1; G6:1; G7:1,30,silver,Merce sensibile; venduta solo a clienti non troppo visibili.
+Attrezzi da artigiano comuni,Caius Rutilo,G1:6; G2:6; G3:5; G4:5; G5:4; G6:3; G7:3,5,silver,"Categoria: strumenti da falegname, muratore, fabbro minore; no masterwork."
+Caltrops,Caius Rutilo,G1:10; G2:10; G3:9; G4:9; G5:8; G6:7; G7:6,1,silver,Oggetto tattico economico.
+Manette comuni,Caius Rutilo,G1:3; G2:3; G3:3; G4:2; G5:2; G6:2; G7:2,15,silver,Domanda in aumento con la crisi.
+Lucchetto medio,Caius Rutilo,G1:4; G2:4; G3:4; G4:3; G5:3; G6:3; G7:2,40,silver,Lucchetto robusto; richiesto da botteghe impaurite.
+Serrature comuni,Caius Rutilo,G1:10; G2:10; G3:9; G4:8; G5:7; G6:6; G7:5,varies,silver,Categoria: serrature semplici e medie; prezzi PF1e ridotti.
+Trappole semplici non magiche,Caius Rutilo,G1:3; G2:3; G3:3; G4:2; G5:2; G6:1; G7:1,varies,silver,"Campanelli, fili, chiodi, ganci, piccoli meccanismi. Non vende trappole letali complete."
+Lampada comune,Caius Rutilo,G1:10; G2:10; G3:9; G4:8; G5:7; G6:6; G7:5,1,silver,Lampada da lavoro; non include olio.
+Lanterna comune,Caius Rutilo,G1:5; G2:5; G3:4; G4:4; G5:3; G6:3; G7:2,7,silver,Lanterna semplice da magazzino o ronda.
+Pala comune,Caius Rutilo,G1:10; G2:10; G3:9; G4:8; G5:7; G6:6; G7:5,2,copper,Pala comune; prezzo ridotto e stock protetto.
+"Pesce secco, razione giornaliera",Anders Crispian,G1:80; G2:78; G3:72; G4:65; G5:58; G6:50; G7:44,4,copper,"Cibo conservato; costo originale, non degradato."
+"Legumi secchi, razione giornaliera",Anders Crispian,G1:100; G2:95; G3:88; G4:78; G5:70; G6:60; G7:52,3,copper,Cibo povero ma stabile; quantità limitata per cliente dal giorno 2.
+"Carne salata, razione giornaliera",Anders Crispian,G1:45; G2:44; G3:40; G4:35; G5:30; G6:24; G7:20,1,silver,Cibo conservato più caro; prezzo originale.
+"Sale da cucina, 1 libbra",Anders Crispian,G1:30; G2:30; G3:28; G4:24; G5:20; G6:16; G7:12,5,gold,Trade good alimentare costoso; mantiene prezzo originale perché cibo/conservazione.
+Conserve miste da viaggio,Anders Crispian,G1:30; G2:30; G3:26; G4:22; G5:18; G6:14; G7:10,2,silver,Pacchetto di cibo conservato; venduto soprattutto a chi paga subito.
+"Olio alimentare comune, fiaschetta",Anders Crispian,G1:20; G2:20; G3:18; G4:15; G5:12; G6:9; G7:7,5,copper,"Olio da cucina, non da lampada; costo alimentare originale."
+"Formaggio duro, razione",Anders Crispian,G1:40; G2:38; G3:34; G4:28; G5:22; G6:18; G7:14,1,silver,Cibo da viaggio; stock in calo ma protetto.
+"Frutta secca, sacchetto",Anders Crispian,G1:35; G2:34; G3:30; G4:25; G5:20; G6:15; G7:12,5,copper,Cibo comune per viaggio e lavoro.
+"Aceto da conservazione, fiaschetta",Anders Crispian,G1:20; G2:20; G3:18; G4:15; G5:12; G6:10; G7:8,3,copper,Usato per conservare e cucinare; prezzo alimentare originale.
+Pasto conservato per 3 giorni,Anders Crispian,G1:18; G2:18; G3:16; G4:14; G5:12; G6:9; G7:7,15,silver,Tre giorni di cibo conservato; costo alimentare aggregato.
+"Grano, 1 libbra",Naevius Prisco,G1:180; G2:170; G3:160; G4:145; G5:130; G6:110; G7:95,1,copper,Trade good alimentare; prezzo originale.
+"Farina, 1 libbra",Naevius Prisco,G1:120; G2:115; G3:108; G4:95; G5:80; G6:65; G7:50,2,copper,"Farina alimentare; prezzo originale, quantità per cliente limitata."
+"Orzo, 1 libbra",Naevius Prisco,G1:90; G2:85; G3:78; G4:70; G5:58; G6:48; G7:40,1,copper,Granaglia povera; alternativa al grano.
+"Riso, 1 libbra",Naevius Prisco,G1:70; G2:68; G3:62; G4:55; G5:48; G6:38; G7:30,2,copper,Merce alimentare che cala dopo carichi deviati e assalti.
+Sacco piccolo di granaglie miste,Naevius Prisco,G1:18; G2:18; G3:16; G4:14; G5:12; G6:9; G7:7,1,silver,Pacco misto per famiglie; una parte viene trattenuta.
+"Crusca, 1 libbra",Naevius Prisco,G1:80; G2:76; G3:70; G4:60; G5:50; G6:40; G7:32,1,copper,"Cibo povero e mangime; prezzo basso, richiesta in aumento."
+"Lenticchie secche, 1 libbra",Naevius Prisco,G1:65; G2:62; G3:58; G4:50; G5:42; G6:35; G7:28,2,copper,Legume comune; prezzo alimentare originale.
+"Fave secche, 1 libbra",Naevius Prisco,G1:70; G2:68; G3:60; G4:52; G5:45; G6:36; G7:28,2,copper,Cibo povero; scorta protetta ma visibilmente in calo.
+"Sacco famiglia di farina, 10 libbre",Naevius Prisco,G1:10; G2:10; G3:9; G4:8; G5:6; G6:4; G7:3,2,silver,Pacco famiglia; prezzo alimentare aggregato.
+Copia autenticata di registro merci,Bobbins McTwist,G1:available; G2:available; G3:available; G4:limited; G5:limited; G6:limited; G7:restricted,2,silver,Servizio di Gilda utile per indagini; dal giorno 6 più difficile.
+Permesso temporaneo di ispezione magazzino,Bobbins McTwist,G1:unavailable; G2:unavailable; G3:case-by-case; G4:case-by-case; G5:limited; G6:limited; G7:restricted,5,silver,Permesso amministrativo; dipende da prove e reputazione dei player.
+Lista pubblica dei carichi contestati,Bobbins McTwist,G1:unavailable; G2:limited; G3:limited; G4:limited; G5:limited; G6:available; G7:restricted,1,silver,Documento riassuntivo utile contro Brutus ma rischioso per Bobbins.
+Mediazione formale della Gilda,Bobbins McTwist,G1:available; G2:available; G3:available; G4:available; G5:limited; G6:limited; G7:restricted,3,silver,Servizio di mediazione; diventa più politico col progredire della crisi.
+Accesso supervisionato a registro vecchio,Bobbins McTwist,G1:unavailable; G2:unavailable; G3:limited; G4:limited; G5:case-by-case; G6:case-by-case; G7:restricted,4,silver,Consultazione sotto sorveglianza; utile per scoprire priorità e riassegnazioni.
+Pentola di ferro comune,Vibius Panciotto Ennio,G1:6; G2:5; G3:5; G4:4; G5:3; G6:2; G7:1,8,copper,"Pentola PF1e 8 sp, ridotta a 8 cp perché non è cibo."
+Calderone comune,Vibius Panciotto Ennio,G1:3; G2:3; G3:2; G4:2; G5:1; G6:1; G7:0,1,silver,"Cauldron PF1e 1 gp, ridotto a 1 sp."
+Utensili da cucina comuni,Vibius Panciotto Ennio,G1:12; G2:10; G3:9; G4:7; G5:5; G6:3; G7:2,1,silver,Set economico per taverne e famiglie.
+"Coltelli da cucina, set",Vibius Panciotto Ennio,G1:10; G2:9; G3:8; G4:6; G5:4; G6:3; G7:2,5,copper,Oggetti comuni non da combattimento; scorte colpite dai ritardi.
+"Ciotole e scodelle, set da 6",Vibius Panciotto Ennio,G1:14; G2:12; G3:10; G4:8; G5:6; G6:4; G7:3,2,copper,"Stoviglie economiche, stock calante."
+Gallina viva,Vibius Panciotto Ennio,G1:20; G2:18; G3:16; G4:12; G5:10; G6:7; G7:5,2,copper,Cibo/animale da cucina; prezzo alimentare originale.
+"Uova, dozzina",Vibius Panciotto Ennio,G1:30; G2:28; G3:24; G4:18; G5:12; G6:8; G7:5,3,copper,Cibo fresco; peggiora con ritardi e insicurezza.
+Spezie comuni da cucina,Vibius Panciotto Ennio,G1:15; G2:14; G3:12; G4:9; G5:6; G6:4; G7:2,5,copper,Spezie non pregiate; scorte sempre meno affidabili.
+"Farina di riserva, 1 libbra",Vibius Panciotto Ennio,G1:45; G2:35; G3:26; G4:18; G5:10; G6:6; G7:missing,2,copper,Cibo; crolla dopo i ritardi e la sparizione del giorno 7.
+Coperte grezze per cucine/taverne,Vibius Panciotto Ennio,G1:8; G2:7; G3:6; G4:4; G5:3; G6:2; G7:1,5,copper,"Tessuto economico da servizio; non cibo, prezzo di campagna."
+Armi da guerra comuni disponibili a pezzi,Durgan Dato,G1:12; G2:10; G3:8; G4:6; G5:4; G6:3; G7:2,varies,silver,Categoria ampia: prezzi PF1e ridotti; stock molto più instabile di Decimus.
+Armi naniche comuni,Durgan Dato,G1:5; G2:4; G3:3; G4:2; G5:2; G6:1; G7:1,varies,silver,"Categoria: asce, martelli e armi culturalmente naniche; Durgan ne ha poche ma di qualità."
+Armi da tiro comuni,Durgan Dato,G1:6; G2:5; G3:4; G4:3; G5:2; G6:2; G7:1,varies,silver,"Archibugi no; archi e balestre comuni sì, stock ridotto."
+Ascia da battaglia,Durgan Dato,G1:5; G2:5; G3:4; G4:3; G5:2; G6:1; G7:1,10,silver,Arma marziale; Durgan perde accesso a metalli rispetto a Decimus.
+Martello da guerra,Durgan Dato,G1:4; G2:4; G3:3; G4:2; G5:2; G6:1; G7:1,12,silver,Arma nanica/da combattimento; stock calante.
+Ascia bipenne,Durgan Dato,G1:2; G2:2; G3:2; G4:1; G5:1; G6:0; G7:0,20,silver,Arma pesante; Durgan non riesce a rifornirla bene.
+Piccone pesante,Durgan Dato,G1:3; G2:3; G3:2; G4:2; G5:1; G6:1; G7:0,8,silver,Arma/strumento robusto; buona per nani e lavoratori.
+Arco corto,Durgan Dato,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,30,silver,Arma a distanza; difficile da rifornire.
+"Frecce, 20",Durgan Dato,G1:18; G2:16; G3:14; G4:11; G5:8; G6:6; G7:4,1,silver,Munizioni; scorte inferiori ai protetti.
+"Dardi da balestra, 10",Durgan Dato,G1:12; G2:10; G3:8; G4:6; G5:4; G6:3; G7:2,1,silver,Munizioni da balestra; calo evidente.
+Armature leggere usate,Durgan Dato,G1:4; G2:4; G3:3; G4:2; G5:2; G6:1; G7:1,varies,silver,Cuoio e cuoio borchiato usati; disponibilità casuale.
+Armature medie usate,Durgan Dato,G1:3; G2:3; G3:2; G4:2; G5:1; G6:1; G7:0,varies,silver,"Chain shirt, scale e simili di seconda mano."
+Cotta di maglia leggera usata,Durgan Dato,G1:2; G2:2; G3:1; G4:1; G5:1; G6:0; G7:0,100,silver,Armatura usata e costosa; difficile da rimpiazzare.
+Scudi comuni usati,Durgan Dato,G1:8; G2:7; G3:5; G4:4; G5:3; G6:2; G7:1,varies,silver,"Buckler, scudi leggeri e pesanti usati."
+Scudo leggero di metallo,Durgan Dato,G1:4; G2:4; G3:3; G4:2; G5:1; G6:1; G7:0,9,silver,Scudo metallico; vittima della scarsità di metallo.
+Riparazione arma o scudo,Durgan Dato,G1:available; G2:available; G3:limited; G4:limited; G5:limited; G6:case-by-case; G7:case-by-case,3,silver,Servizio artigianale; tempi peggiori dal giorno 5.
+Rifinitura grezza di arma,Durgan Dato,G1:available; G2:limited; G3:limited; G4:case-by-case; G5:case-by-case; G6:restricted; G7:restricted,8,silver,Lavoro non masterwork; utile su drop o armi danneggiate.
+"Acciaio di recupero, 1 libbra",Durgan Dato,G1:20; G2:18; G3:14; G4:10; G5:7; G6:4; G7:2,1,copper,"Materiale da recupero; prezzo di campagna, stock in calo."
+Pergamene livello 0 comuni,Mauro Tersi,G1:12; G2:11; G3:10; G4:8; G5:7; G6:5; G7:4,13,silver,"Categoria: luce, messaggio, lettura del magico, guida. Prezzo PF1e ridotto."
+Pergamene livello 1 comuni,Mauro Tersi,G1:5; G2:5; G3:4; G4:3; G5:2; G6:2; G7:1,25,silver,"Categoria: allarme, cura leggera, scudo, sonno se disponibile."
+Pergamena luce,Mauro Tersi,G1:5; G2:5; G3:4; G4:3; G5:3; G6:2; G7:2,13,silver,Pergamena livello 0; scorte in calo.
+Pergamena messaggio,Mauro Tersi,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,13,silver,Utile per comunicazioni durante indagini.
+Pergamena cura ferite leggere,Mauro Tersi,G1:2; G2:2; G3:2; G4:1; G5:1; G6:1; G7:0,25,silver,Pergamena divina semplice; venduta con cautela.
+Pergamena individuazione del magico,Mauro Tersi,G1:3; G2:3; G3:3; G4:2; G5:2; G6:1; G7:1,13,silver,Utile per trappole magiche e oggetti sospetti.
+Inchiostro arcano comune,Mauro Tersi,G1:10; G2:9; G3:8; G4:6; G5:5; G6:3; G7:2,8,silver,Reagente da scrittura; stock colpito dai ritardi.
+Componenti materiali comuni,Mauro Tersi,G1:30; G2:28; G3:24; G4:18; G5:14; G6:10; G7:7,5,copper,Componenti economici; calo del mercato magico legale.
+Pozioni comuni in ceramica,Mauro Tersi,G1:4; G2:4; G3:3; G4:2; G5:2; G6:1; G7:1,50,silver,Pozioni comuni di 1° livello in contenitore non pregiato.
+Pozioni comuni in ampolla di vetro,Mauro Tersi,G1:1; G2:1; G3:1; G4:1; G5:0; G6:0; G7:0,100,silver,"Stessa base, ma +50 silver per ampolla di vetro pregiato."
+Custodia per pergamene,Mauro Tersi,G1:6; G2:5; G3:5; G4:4; G5:3; G6:2; G7:1,1,silver,Scroll case PF1e 1 gp ridotto a 1 sp.
+Carta fine per incantesimi,Mauro Tersi,G1:20; G2:18; G3:15; G4:12; G5:9; G6:6; G7:4,2,silver,Materiale di consumo da scriba; sempre più difficile da rimpiazzare.
+Pozioni comuni in ceramica,Gnaeus Petron,G1:5; G2:5; G3:4; G4:3; G5:2; G6:1; G7:0,50,silver,"Categoria: cura leggera, resistenza, protezione minore. Nessun sovrapprezzo vetro."
+Pozioni comuni in ampolla di vetro,Gnaeus Petron,G1:2; G2:2; G3:1; G4:1; G5:0; G6:0; G7:0,100,silver,Base 50 silver + 50 silver di ampolla di vetro pregiato.
+Pozione cura ferite leggere in ceramica,Gnaeus Petron,G1:3; G2:3; G3:2; G4:2; G5:1; G6:1; G7:0,50,silver,Pozione senza sovrapprezzo da vetro; stock fragile.
+Pozione cura ferite leggere in ampolla di vetro,Gnaeus Petron,G1:2; G2:2; G3:1; G4:1; G5:0; G6:0; G7:0,100,silver,Pozione + ampolla vetro pregiato da +50 silver.
+Antitossina,Gnaeus Petron,G1:2; G2:2; G3:1; G4:1; G5:1; G6:0; G7:0,50,silver,Rimedio raro per un indipendente; difficile da rimpiazzare.
+Pergamena scudo,Gnaeus Petron,G1:1; G2:1; G3:1; G4:0; G5:0; G6:0; G7:0,25,silver,Pergamena difensiva; Gnaeus la tiene per clienti affidabili.
+Pergamene livello 0 residue,Gnaeus Petron,G1:8; G2:7; G3:6; G4:4; G5:3; G6:2; G7:1,13,silver,Piccole pergamene rimaste; non sempre può sostituirle.
+Kit reagenti da diagnosi,Gnaeus Petron,G1:4; G2:4; G3:3; G4:2; G5:1; G6:1; G7:0,10,silver,"Kit per controllare monete, metalli o sostanze sospette."
+Veleno/antiveleno diagnostico non letale,Gnaeus Petron,G1:2; G2:2; G3:1; G4:1; G5:0; G6:0; G7:0,25,silver,"Reagente da laboratorio, non veleno da combattimento."
+Ampolle di ceramica vuote,Gnaeus Petron,G1:20; G2:18; G3:15; G4:12; G5:8; G6:5; G7:2,1,copper,Contenitore economico per preparati.
+Ampolle di vetro vuote,Gnaeus Petron,G1:4; G2:4; G3:3; G4:2; G5:1; G6:0; G7:0,50,silver,Vetro pregiato della campagna; solo il contenitore costa 50 silver.
+Pagnotta comune,Larto Vero,G1:80; G2:75; G3:60; G4:35; G5:25; G6:18; G7:12,2,copper,"Cibo base; prezzo originale basso, stock colpito dalla farina sparita."
+Pane scuro povero,Larto Vero,G1:100; G2:90; G3:70; G4:45; G5:32; G6:22; G7:15,1,copper,Pane economico; Larto cerca di mantenerlo accessibile.
+Pasto povero,Larto Vero,G1:30; G2:28; G3:22; G4:16; G5:12; G6:8; G7:5,1,silver,Cibo caldo semplice; prezzo originale.
+Pasto comune,Larto Vero,G1:20; G2:18; G3:14; G4:9; G5:6; G6:4; G7:2,3,silver,Pasto più completo; diminuisce con la scarsità.
+Focaccia semplice,Larto Vero,G1:40; G2:36; G3:25; G4:14; G5:10; G6:7; G7:5,3,copper,Cibo da strada; stock crolla dopo giorno 4.
+Sacchetto di farina per famiglia,Larto Vero,G1:12; G2:10; G3:6; G4:0; G5:3; G6:2; G7:1,2,copper,Farina rivenduta solo quando disponibile; giorno 4 azzerata.
+Pane raffermo da beneficenza,Larto Vero,G1:15; G2:12; G3:8; G4:5; G5:4; G6:2; G7:0,0,copper,Pane donato o quasi gratuito; la scarsità lo fa sparire.
+Biscotti secchi da viaggio,Larto Vero,G1:25; G2:22; G3:18; G4:10; G5:8; G6:5; G7:3,5,copper,Cibo semplice da viaggio; prezzo alimentare originale.
+"Lievito madre, porzione",Larto Vero,G1:8; G2:7; G3:5; G4:3; G5:2; G6:1; G7:0,1,copper,Ingrediente da forno; diventa raro perché Larto lavora meno.
+Valutazione monete e metalli,Octavius Brenno,G1:available; G2:available; G3:available; G4:available; G5:limited; G6:limited; G7:restricted,5,copper,Servizio tecnico; utile per monete false e metalli strani.
+Perizia scritta su moneta sospetta,Octavius Brenno,G1:available; G2:available; G3:available; G4:limited; G5:limited; G6:case-by-case; G7:restricted,2,silver,Documento di perizia; può creare problemi politici.
+Lente da gioielliere semplice,Octavius Brenno,G1:3; G2:3; G3:2; G4:2; G5:1; G6:1; G7:1,100,silver,"Magnifying glass PF1e 100 gp, ridotta a 100 sp."
+Bilancina da banco,Octavius Brenno,G1:2; G2:2; G3:2; G4:1; G5:1; G6:1; G7:0,2,silver,Strumento per pesare monete; domanda in aumento dopo i falsi.
+Pesi da banco certificati,Octavius Brenno,G1:5; G2:5; G3:4; G4:3; G5:2; G6:1; G7:1,1,silver,Piccolo set di pesi; utile contro monete contraffatte.
+Anello d'argento semplice,Octavius Brenno,G1:8; G2:8; G3:7; G4:6; G5:5; G6:4; G7:3,5,silver,Gioiello comune; oggetto da pegno o regalo.
+Collana di rame decorata,Octavius Brenno,G1:10; G2:9; G3:8; G4:6; G5:5; G6:3; G7:2,8,copper,"Gioiello povero, vendibile come pegno."
+Gemma comune non tagliata,Octavius Brenno,G1:10; G2:10; G3:9; G4:8; G5:7; G6:5; G7:4,10,silver,Piccola pietra da commercio; Octavius la valuta con cautela.
+Gemma tagliata modesta,Octavius Brenno,G1:4; G2:4; G3:3; G4:3; G5:2; G6:2; G7:1,25,silver,"Gemma semplice, prezzo di campagna."
+Monete false da studio,Octavius Brenno,G1:0; G2:0; G3:1; G4:2; G5:3; G6:2; G7:1,0,copper,Non vendute ufficialmente: campioni confiscati o tenuti per analisi.
+Riparazione gioiello semplice,Octavius Brenno,G1:available; G2:available; G3:available; G4:limited; G5:limited; G6:case-by-case; G7:case-by-case,5,copper,Servizio di banco; rallenta con la crisi.
+Attrezzi da fabbro comuni,Borin Martelferro,G1:4; G2:2; G3:0; G4:1; G5:1; G6:2; G7:1,5,silver,Stock colpito dal furto alla forgia; recupera solo parzialmente se aiutato.
+Attrezzi da fabbro su misura nanica,Borin Martelferro,G1:2; G2:1; G3:0; G4:0; G5:1; G6:1; G7:1,10,silver,Attrezzi difficili da usare per umani; centrale nel furto.
+Armi semplici forgiate da Borin,Borin Martelferro,G1:8; G2:5; G3:2; G4:3; G5:3; G6:2; G7:1,varies,silver,"Pugnali, lance, mazze semplici. Stock ridotto dal furto degli attrezzi."
+Armi naniche leggere,Borin Martelferro,G1:4; G2:2; G3:0; G4:1; G5:1; G6:1; G7:0,varies,silver,Piccole asce e martelli nanici; produzione quasi ferma dopo giorno 2.
+Riparazione arma comune,Borin Martelferro,G1:available; G2:limited; G3:unavailable; G4:limited; G5:limited; G6:case-by-case; G7:case-by-case,3,silver,Servizio artigiano; giorno 3 quasi fermo.
+Riparazione armatura leggera,Borin Martelferro,G1:available; G2:limited; G3:unavailable; G4:limited; G5:limited; G6:case-by-case; G7:case-by-case,5,silver,Servizio ridotto per mancanza di attrezzi.
+"Chiodi robusti, 10",Borin Martelferro,G1:30; G2:18; G3:10; G4:12; G5:10; G6:8; G7:6,1,copper,Minuteria da lavoro; danneggiata da furti e carichi deviati.
+"Cerniere di ferro, coppia",Borin Martelferro,G1:12; G2:8; G3:4; G4:5; G5:4; G6:3; G7:2,2,silver,Materiale per porte e casse; produzione instabile.
+"Ganci da carico, set da 4",Borin Martelferro,G1:10; G2:6; G3:3; G4:4; G5:3; G6:2; G7:1,1,silver,Ferramenta per magazzini; richiesta ma poco disponibile.
+Piastre di rinforzo per porta,Borin Martelferro,G1:6; G2:3; G3:1; G4:2; G5:2; G6:1; G7:1,3,silver,Richieste da botteghe impaurite.
+Serratura semplice artigianale,Borin Martelferro,G1:3; G2:1; G3:0; G4:1; G5:1; G6:0; G7:0,20,silver,Produzione artigianale limitata.
+Rifinitura grezza di drop mostruosi,Borin Martelferro,G1:0; G2:0; G3:0; G4:0; G5:0; G6:1; G7:1,10,silver,Servizio speciale se i player portano materiali strani; non sempre accetta.
+Sconto futuro su armamenti,Borin Martelferro,G1:unavailable; G2:quest; G3:quest; G4:0; G5:0; G6:0; G7:0,0,copper,Ricompensa narrativa se i player recuperano gli attrezzi.
+"Grano accumulato, 1 libbra",Brutus Verro,G1:300; G2:320; G3:340; G4:360; G5:330; G6:220; G7:120,1,copper,Scorte alte e sospette; cala quando diventa capro espiatorio.
+"Farina riassegnata, 1 libbra",Brutus Verro,G1:80; G2:100; G3:130; G4:160; G5:140; G6:80; G7:30,2,copper,Merce formalmente riassegnata; prova forte contro Brutus.
+Sacco di grano da deposito,Brutus Verro,G1:30; G2:34; G3:38; G4:42; G5:35; G6:20; G7:8,1,silver,Stock da magazzino; non sempre disponibile pubblicamente.
+"Riso da carico deviato, 1 libbra",Brutus Verro,G1:20; G2:25; G3:35; G4:45; G5:38; G6:24; G7:10,2,copper,Merce sospetta collegabile a carichi deviati.
+"Orzo da rivendita, 1 libbra",Brutus Verro,G1:60; G2:70; G3:80; G4:90; G5:75; G6:45; G7:20,1,copper,"Stock da speculazione; alimentare, prezzo originale."
+Vendita all'ingrosso protetta,Brutus Verro,G1:available; G2:available; G3:available; G4:available; G5:contested; G6:contested; G7:restricted,0,copper,"Contratto/servizio, non vendita da banco; dopo giorno 5 diventa rischioso."
+Contratto di riassegnazione merce,Brutus Verro,G1:available; G2:available; G3:available; G4:available; G5:contested; G6:dangerous; G7:restricted,0,copper,Documento commerciale; utile come prova nelle false lead.
+Sacchi vuoti marchiati Verro,Brutus Verro,G1:20; G2:20; G3:18; G4:16; G5:12; G6:8; G7:4,1,copper,Contenitori con marchio commerciale; possono essere indizio.
+Copia privata di ricevuta,Sergerro Atranus,G1:unavailable; G2:unavailable; G3:limited; G4:limited; G5:limited; G6:quest; G7:missing,0,copper,"Prova documentale contro Brutus, disponibile solo tramite quest."
+Libro contabile secondario,Sergerro Atranus,G1:unavailable; G2:unavailable; G3:rumored; G4:rumored; G5:limited; G6:quest; G7:missing,0,copper,"Oggetto narrativo: contiene discrepanze, non il piano di Varro."
+Servizio di ricopiatura discreta,Sergerro Atranus,G1:available; G2:available; G3:available; G4:limited; G5:limited; G6:dangerous; G7:missing,1,silver,Servizio contabile; dal giorno 6 diventa pericoloso chiederlo.
+Sigillo di deposito copiato,Sergerro Atranus,G1:unavailable; G2:unavailable; G3:rumored; G4:limited; G5:limited; G6:quest; G7:missing,0,copper,Non è vendita ufficiale: prova o oggetto sospetto se trovato.
+Zaino comune,Aferio Lento,G1:8; G2:8; G3:7; G4:5; G5:0; G6:3; G7:2,2,silver,Attrezzatura comune; giorno 5 sciopero/rifiuto di consegnare.
+Sacco di tela,Aferio Lento,G1:25; G2:24; G3:20; G4:16; G5:0; G6:10; G7:6,1,copper,Contenitore economico; colpito da intimidazioni e sciopero.
+Borsa da cintura,Aferio Lento,G1:20; G2:18; G3:15; G4:12; G5:0; G6:8; G7:5,1,silver,Pouch PF1e 1 gp ridotto a 1 sp.
+"Corda di canapa, 15 m",Aferio Lento,G1:6; G2:6; G3:5; G4:3; G5:0; G6:2; G7:1,1,silver,Stock minore rispetto a Caius; bersaglio di Aulus.
+Razioni da viaggio,Aferio Lento,G1:20; G2:18; G3:14; G4:10; G5:0; G6:6; G7:3,5,silver,Cibo da viaggio PF1e; prezzo originale mantenuto.
+Torcia,Aferio Lento,G1:50; G2:45; G3:36; G4:28; G5:0; G6:18; G7:10,1,copper,Oggetto comune; giorno 5 non consegna.
+Otre,Aferio Lento,G1:14; G2:12; G3:9; G4:7; G5:0; G6:5; G7:3,1,silver,Waterskin PF1e 1 gp ridotto a 1 sp.
+Coperta invernale,Aferio Lento,G1:10; G2:9; G3:7; G4:5; G5:0; G6:3; G7:2,5,copper,Coperta comune; stock irregolare.
+Kit da campo economico,Aferio Lento,G1:5; G2:5; G3:4; G4:3; G5:0; G6:2; G7:1,1,silver,Pacco di utensili semplici; danneggiato dalla pressione degli uomini di Aulus.
+Tenda semplice,Aferio Lento,G1:3; G2:3; G3:2; G4:1; G5:0; G6:1; G7:0,10,silver,Tenda comune PF1e degradata; difficile da rimpiazzare.
+Gavetta e stoviglie da viaggio,Aferio Lento,G1:12; G2:10; G3:8; G4:6; G5:0; G6:4; G7:2,5,copper,Equipaggiamento base da viaggio; giorno 5 blocco totale.
+Scatola da esca/piccolo contenitore,Aferio Lento,G1:15; G2:12; G3:10; G4:8; G5:0; G6:5; G7:3,2,copper,Contenitore economico per piccoli oggetti.
+Metalli comuni da bottega,Plautia Ramefine,G1:60; G2:52; G3:42; G4:32; G5:22; G6:14; G7:9,varies,copper,"Categoria: ferro, rame, stagno, fili e piastrine. Stock colpito perché rifiuta protezione."
+"Rame, 1 libbra",Plautia Ramefine,G1:40; G2:35; G3:28; G4:22; G5:16; G6:10; G7:6,5,copper,Trade good non alimentare con moneta abbassata.
+"Filo di rame, rocchetto",Plautia Ramefine,G1:12; G2:11; G3:9; G4:7; G5:5; G6:3; G7:2,1,silver,"Materiale utile a trappole, riparazioni e piccoli congegni."
+"Ferro, 1 libbra",Plautia Ramefine,G1:35; G2:28; G3:20; G4:15; G5:10; G6:6; G7:4,1,copper,Trade good non alimentare degradato da sp a cp.
+"Stagno, 1 libbra",Plautia Ramefine,G1:20; G2:18; G3:14; G4:10; G5:8; G6:5; G7:3,3,copper,Metallo comune per riparazioni e stagnature.
+"Cerniere piccole, coppia",Plautia Ramefine,G1:16; G2:14; G3:11; G4:8; G5:5; G6:3; G7:2,1,silver,"Minuteria; utile per casse, porte e trappole semplici."
+Serratura semplice,Plautia Ramefine,G1:6; G2:5; G3:4; G4:3; G5:2; G6:1; G7:0,20,silver,Quasi esaurita dopo controlli e intimidazioni.
+Ago di metallo fine,Plautia Ramefine,G1:30; G2:28; G3:24; G4:18; G5:14; G6:9; G7:6,5,copper,"Minuteria utile per cucito, riparazioni, piccoli meccanismi."
+Molle semplici,Plautia Ramefine,G1:10; G2:9; G3:7; G4:5; G5:3; G6:2; G7:1,2,silver,Materiale per congegni e trappole semplici.
+Piastre piccole di rame,Plautia Ramefine,G1:15; G2:14; G3:11; G4:8; G5:5; G6:3; G7:2,8,copper,Materiale per riparazioni leggere.
+"Rivetti, 20",Plautia Ramefine,G1:40; G2:36; G3:28; G4:20; G5:14; G6:8; G7:5,1,copper,"Minuteria da cuoio, ferro e casse."
+"Olio da lampada, fiaschetta",Velio Stoppino,G1:45; G2:40; G3:32; G4:22; G5:14; G6:8; G7:0,1,copper,Olio non alimentare; giorno 7 banco chiuso per sparizione.
+Candela comune,Velio Stoppino,G1:100; G2:90; G3:75; G4:55; G5:40; G6:25; G7:0,1,copper,Candela standard; sparisce dal mercato quando Velio viene preso.
+"Candele cerate migliori, set da 5",Velio Stoppino,G1:20; G2:18; G3:14; G4:10; G5:7; G6:4; G7:0,5,copper,Candele migliori per taverne e case del ceto medio.
+Lanterna schermata,Velio Stoppino,G1:5; G2:5; G3:4; G4:3; G5:2; G6:1; G7:0,7,silver,Lanterna utile per ronde o indagini notturne.
+Lanterna comune,Velio Stoppino,G1:8; G2:8; G3:6; G4:5; G5:3; G6:2; G7:0,7,silver,Lanterna PF1e degradata; meno robusta di quelle di Caius.
+Sapone comune,Velio Stoppino,G1:25; G2:22; G3:18; G4:13; G5:9; G6:5; G7:0,5,copper,Bene quotidiano; cala per intimidazioni e chiusura del banco.
+"Stoppini di ricambio, 10",Velio Stoppino,G1:40; G2:36; G3:30; G4:22; G5:14; G6:8; G7:0,1,copper,Consumabile per lampade; la sparizione crea rumore pratico.
+"Cera grezza, blocco piccolo",Velio Stoppino,G1:25; G2:22; G3:18; G4:12; G5:8; G6:5; G7:0,2,copper,Materia prima per candele; stock colpito.
+Lampada a olio semplice,Velio Stoppino,G1:10; G2:9; G3:7; G4:5; G5:3; G6:2; G7:0,1,silver,Lampada comune; non include olio.
+"Lucignoli da taverna, fascio",Velio Stoppino,G1:20; G2:18; G3:15; G4:10; G5:6; G6:3; G7:0,3,copper,Ricambi per taverne minori; il giorno 7 crea problemi pratici.

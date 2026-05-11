@@ -4,6 +4,7 @@ __pycache__/
 *.pyo
 *.pyd
 *.so
+*.py
 
 # Virtual environments
 .venv/
@@ -30,4 +31,4 @@ dist/
 *.oft
 
 # Project folders
-backgrounds/
+Apps/

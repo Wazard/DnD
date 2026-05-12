@@ -5,6 +5,7 @@ __pycache__/
 *.pyd
 *.so
 *.py
+*.mp3
 
 # Virtual environments
 .venv/
@@ -31,4 +32,6 @@ dist/
 *.oft
 
 # Project folders
-backgrounds/
+images/
+Apps/
+NPC_list_phase_1.csv
